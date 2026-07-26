@@ -36,7 +36,12 @@
 	branch = sg200x-dev
 [submodule "osdrv"]
 	path = osdrv
-	url = https://github.com/sophgo/osdrv.git
+	# Fork carrying the mosaic colour-LUT patch; see osdrv branch
+	# feat/mosaic-colour-lut. Upstream sophgo/osdrv has no way for
+	# userspace to colour the privacy-mask grid, so its MOSAIC renders as
+	# television static rather than pixelation.
+	url = https://github.com/suharvest/osdrv.git
+	branch = feat/mosaic-colour-lut
 	branch = sg200x-dev
 [submodule "ramdisk"]
 	path = ramdisk
